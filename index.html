@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090817"><title>For Nishu ✦</title>
+<style>
+:root{--ink:#fbf4ff;--muted:#c8badb;--line:#d7baff44}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#302354 0%,#15112d 43%,#080713 100%);color:var(--ink);font-family:Georgia,serif;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0}.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:twinkle 3s infinite alternate}@keyframes twinkle{to{opacity:.12;transform:scale(.55)}}
+main{position:relative;z-index:1}.page{min-height:100svh;padding:80px 18px 45px;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;max-width:850px;margin:auto}.page.active{display:flex;animation:appear .7s ease}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.eyebrow{font:10px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#c7a9f8}h1{font-size:clamp(36px,8vw,66px);font-weight:normal;line-height:1.1;margin:18px 0;text-shadow:0 0 30px #b68bff66}h2{font-size:clamp(29px,6vw,44px);font-weight:normal;margin:14px 0}p{max-width:650px;color:var(--muted);font-size:17px;line-height:1.9}.subtitle{font-style:italic;color:#e2d5f5}
+.card{width:min(100%,650px);padding:clamp(24px,6vw,46px);border:1px solid var(--line);border-radius:25px;background:#17132bc9;box-shadow:0 20px 80px #0005;backdrop-filter:blur(12px)}
+button{font:14px Arial,sans-serif;letter-spacing:1px;color:white;border:1px solid #d9bdff77;background:linear-gradient(135deg,#7655a8,#3a285e);border-radius:40px;padding:15px 25px;cursor:pointer;transition:.2s;min-width:115px}button:hover{transform:translateY(-3px);box-shadow:0 0 25px #b68bff55}.choices{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px}.yes{background:linear-gradient(135deg,#a76cc6,#67428f)}.no{background:#211a35;border-color:#a995c577}.small{font:11px Arial,sans-serif;color:#9587ac;letter-spacing:1.5px;margin-top:22px}
+.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;width:100%;margin:25px 0}.photo{aspect-ratio:4/5;border:1px solid #c9a8ef55;border-radius:17px;overflow:hidden;box-shadow:0 12px 36px #0005;background:#211832}.photo img{width:100%;height:100%;object-fit:cover;display:block}.photo:nth-child(4) img{object-position:center 45%}.love-line{font-size:clamp(19px,4vw,25px);line-height:1.7;color:#f4dfff;font-style:italic;margin:22px auto;max-width:620px}.arrow{margin-top:22px;min-width:0;width:58px;height:58px;border-radius:50%;font-size:25px;padding:0}.final-star{font-size:58px;filter:drop-shadow(0 0 20px #c9a0ff)}footer{padding:20px;color:#85789d;font:10px Arial,sans-serif;letter-spacing:3px}
+@media(max-width:480px){.photo-grid{gap:9px}.page{padding-left:14px;padding-right:14px}.photo{aspect-ratio:3/4}}
+</style></head>
+<body><div id="stars"></div><main>
+<section class="page active" id="page1">
+ <div class="eyebrow">A little question beneath a million stars</div><div style="font-size:54px;margin:18px">☾</div>
+ <div class="card"><div class="eyebrow">For Nishu</div>
+ <h1>Would you want to stay with me for the rest of your life?</h1>
+ <p class="subtitle">I have a tiny question for you, my favourite person.</p>
+ <div class="choices"><button class="yes" onclick="go(2)">YES ♡</button><button class="yes" onclick="go(2)">YES ✨</button></div>
+ <div class="small">TWO YESes. ONE VERY HOPEFUL IDIOT.</div></div>
+</section>
+<section class="page" id="page2"><div class="eyebrow">Okay, one more thing...</div><div class="card">
+ <div style="font-size:42px">🥺</div><h2>Are you sure?</h2>
+ <p>Ik you want to be with me for the rest of your life, but are you sure you wanna be with this dumb idiot?</p>
+ <div class="choices"><button class="yes" onclick="go(3)">YES, YOU IDIOT ❤️</button><button class="no" onclick="nope()">NO</button></div>
+ <div class="small" id="noHint">Choose wisely, Nishu. There's a very excited idiot waiting.</div></div>
+</section>
+<section class="page" id="page3"><div class="eyebrow">A few pieces of us</div><h2>My favourite little memories ♡</h2>
+ <p>Every picture holds a tiny world of its own.</p>
+ <div class="photo-grid">
+  <div class="photo"><img src="memory1.jpg" alt="A photo of us together"></div>
+  <div class="photo"><img src="memory2.jpg" alt="A selfie together"></div>
+  <div class="photo"><img src="memory3.jpg" alt="A happy memory together"></div>
+  <div class="photo"><img src="memory4.jpg" alt="Holding hands"></div>
+ </div>
+ <div class="love-line">i loveee you rasgula idk lol why I kept ur name rasgula but ur the sweetest thing that ever happened to me ♡</div>
+ <button class="arrow" aria-label="Next page" onclick="go(4)">↓</button><div class="small">THERE'S ONE MORE LITTLE THING</div>
+</section>
+<section class="page" id="page4"><div class="eyebrow">A tiny promise</div><div class="card">
+ <div class="final-star">✧</div><h2>In every version of the universe...</h2>
+ <p>I hope we keep finding reasons to laugh, keep making silly memories, and keep choosing the little moments together.</p>
+ <p class="love-line">If life is a whole galaxy of possibilities, I'm really glad I get to explore mine with you, Nishu. ❤️</p>
+ <p>Thank you for being my favourite notification, my sweetest rasgula, and my favourite plot twist.</p>
+ <div style="font-size:26px;margin-top:12px">♡ ∞ ☾</div></div><footer>MADE WITH LOVE, JUST FOR NISHU</footer>
+</section></main>
+<script>
+const sf=document.getElementById('stars');for(let i=0;i<115;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*4+'s';s.style.opacity=.2+Math.random()*.7;sf.appendChild(s)}
+function go(n){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById('page'+n).classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
+function nope(){document.getElementById('noHint').textContent='Hehe, that button seems to be on a little break. Try the other one? ♡'}
+</script></body></html>
